@@ -5,6 +5,7 @@
 **<Textfield - EAN>**
 * User may enter an EAN
 * OnInput-change: search for EAN, display result in suggestions drop down
+** use typeahead: http://valor-software.com/ngx-bootstrap/#/typeahead
 ** if user selects a result from drop down, name and manufacturer are automatically filled
 
 **<Textfield - Manufacturer>**
